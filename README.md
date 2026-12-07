@@ -36,6 +36,10 @@
 
 Forest Fires Prediction is a single Jupyter notebook that studies the UCI Forest Fires dataset (Cortez and Morais, 2007). It first predicts the burned area as a regression problem, then turns the area into five classes from very low to very high and compares several classifiers. The notebook was written for Google Colab and includes forms where you enter weather values and read the predicted class. A short paper in Turkish describes the results.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/Forestfires-Prediction-with-Machine-Learning/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/Forestfires-Prediction-with-Machine-Learning" alt="Avatars of the people who contributed to Forest Fires Prediction"></a>
+</p>
+
 ---
 
 ## Why Forest Fires Prediction
