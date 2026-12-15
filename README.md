@@ -42,6 +42,14 @@ Forest Fires Prediction is a single Jupyter notebook that studies the UCI Forest
 
 ---
 
+## Sponsors
+
+Want to support us? For sponsorship inquiries: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Forestfires-Prediction-with-Machine-Learning)**
+
+We need your support to share this work with the world.
+
+<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Forestfires-Prediction-with-Machine-Learning"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-en.svg" alt="Your logo here" width="240" height="80"></a>
+
 ## Why Forest Fires Prediction
 
 The notebook walks through the problem from both directions.
@@ -156,3 +164,7 @@ If Forest Fires Prediction is useful to you, a ⭐ helps other people find it.
 [MIT License](LICENSE). Photos behind the screenshots are credited in [docs/assets/readme/CREDITS.md](docs/assets/readme/CREDITS.md).
 
 [![views](https://hits.sh/github.com/mertkayacs/Forestfires-Prediction-with-Machine-Learning.svg?view=today-total&style=flat-square&label=views&color=B4492F&labelColor=1E2A38)](https://github.com/mertkayacs/Forestfires-Prediction-with-Machine-Learning)
+
+---
+
+<sub>Like this project? [Become a sponsor](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Forestfires-Prediction-with-Machine-Learning) and see your company or product here.</sub>
